@@ -1,9 +1,7 @@
 12.29 4:10 PM
-Netflix movie recommendation system requirements 
-These libraries required to install 
 
 streamlit
 requests
 scikit-learn
 pandas
-numpy
+numpy 
